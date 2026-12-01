@@ -2296,3 +2296,10 @@
 2026-11-27 21:55:38,886 INFO USO last_bar=2026-11-27 12:30:00-05:00 age=266min -> market closed/stale
 2026-11-27 21:55:39,067 INFO XLE last_bar=2026-11-27 12:30:00-05:00 age=266min -> market closed/stale
 2026-11-27 21:55:39,792 INFO STATUS market=closed equity=$11055.74 cash=$11075.63 dailyPL=0.00% positions=['UCO'] pending=0 trades=137
+2026-12-01 03:47:06,216 INFO GLD last_bar=2026-11-30 15:30:00-05:00 age=437min -> market closed/stale
+2026-12-01 03:47:06,574 INFO SPY last_bar=2026-11-30 15:30:00-05:00 age=437min -> market closed/stale
+2026-12-01 03:47:06,936 INFO UCO last_bar=2026-11-30 15:30:00-05:00 age=437min -> market closed/stale
+2026-12-01 03:47:07,241 INFO UNG last_bar=2026-11-30 15:30:00-05:00 age=437min -> market closed/stale
+2026-12-01 03:47:07,611 INFO USO last_bar=2026-11-30 15:30:00-05:00 age=437min -> market closed/stale
+2026-12-01 03:47:07,958 INFO XLE last_bar=2026-11-30 15:30:00-05:00 age=437min -> market closed/stale
+2026-12-01 03:47:08,194 INFO STATUS market=closed equity=$11071.70 cash=$11075.63 dailyPL=0.00% positions=['UCO'] pending=0 trades=137
