@@ -16,10 +16,10 @@
     }
   ],
   "open_orders": [],
-  "last_sync": "2026-12-01T03:47:08.193537+00:00",
+  "last_sync": "2026-12-02T11:45:18.427624+00:00",
   "account": {
     "status": "ACTIVE",
-    "equity": "100019.82",
+    "equity": "100091.15",
     "cash": "98892.2",
     "buying_power": "197784.4",
     "mode": "paper"
