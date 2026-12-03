@@ -2327,3 +2327,10 @@
 2026-12-03 16:02:01,952 INFO XLE price=63.06 rsi=43.1 signal=FLAT action=flat
 2026-12-03 16:02:02,079 INFO MIRROR FILLED sell UCO 22.7894 @ 50.28 (sim 47.37, slippage/sh -2.9100)
 2026-12-03 16:02:02,552 INFO STATUS market=open equity=$11049.82 cash=$11049.82 dailyPL=-0.62% positions=[] pending=0 trades=138
+2026-12-03 16:32:02,392 INFO GLD price=343.38 rsi=74.4 signal=FLAT action=flat
+2026-12-03 16:32:02,393 INFO SPY price=738.86 rsi=55.6 signal=FLAT action=flat
+2026-12-03 16:32:02,394 INFO UCO price=50.69 rsi=44.2 signal=FLAT action=flat
+2026-12-03 16:32:02,395 INFO UNG price=10.13 rsi=65.8 signal=FLAT action=flat
+2026-12-03 16:32:02,396 INFO USO price=142.21 rsi=45.2 signal=FLAT action=flat
+2026-12-03 16:32:02,397 INFO XLE price=63.21 rsi=47.1 signal=FLAT action=flat
+2026-12-03 16:32:03,192 INFO STATUS market=open equity=$11049.82 cash=$11049.82 dailyPL=-0.62% positions=[] pending=0 trades=138
