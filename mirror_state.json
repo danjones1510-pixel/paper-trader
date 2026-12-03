@@ -15,11 +15,21 @@
       "slippage_per_share": 0.1264
     }
   ],
-  "open_orders": [],
-  "last_sync": "2026-12-02T11:45:18.427624+00:00",
+  "open_orders": [
+    {
+      "client_order_id": "d587db07-a0f8-48c4-b349-ad2c6ec13592",
+      "symbol": "UCO",
+      "side": "sell",
+      "qty": 22.789371,
+      "sim_price": 47.369998931884766,
+      "reason": "close",
+      "submitted_at": "2026-12-03T15:49:07.482781+00:00"
+    }
+  ],
+  "last_sync": "2026-12-03T15:49:07.482952+00:00",
   "account": {
     "status": "ACTIVE",
-    "equity": "100091.15",
+    "equity": "100041.01",
     "cash": "98892.2",
     "buying_power": "197784.4",
     "mode": "paper"
