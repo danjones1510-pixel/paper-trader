@@ -13,9 +13,7 @@
       "filled_qty": 22.789371,
       "filled_at": "2026-11-20T20:07:54.965286405Z",
       "slippage_per_share": 0.1264
-    }
-  ],
-  "open_orders": [
+    },
     {
       "client_order_id": "d587db07-a0f8-48c4-b349-ad2c6ec13592",
       "symbol": "UCO",
@@ -23,15 +21,21 @@
       "qty": 22.789371,
       "sim_price": 47.369998931884766,
       "reason": "close",
-      "submitted_at": "2026-12-03T15:49:07.482781+00:00"
+      "submitted_at": "2026-12-03T15:49:07.482781+00:00",
+      "status": "filled",
+      "fill_price": 50.28,
+      "filled_qty": 22.789371,
+      "filled_at": "2026-12-03T15:49:10.850250128Z",
+      "slippage_per_share": -2.91
     }
   ],
-  "last_sync": "2026-12-03T15:49:07.482952+00:00",
+  "open_orders": [],
+  "last_sync": "2026-12-03T16:02:02.551010+00:00",
   "account": {
     "status": "ACTIVE",
-    "equity": "100041.01",
-    "cash": "98892.2",
-    "buying_power": "197784.4",
+    "equity": "100038.05",
+    "cash": "100038.05",
+    "buying_power": "200076.1",
     "mode": "paper"
   }
 }
