@@ -2488,3 +2488,10 @@
 2026-12-17 19:02:01,434 INFO USO price=135.92 rsi=73.2 signal=FLAT action=flat
 2026-12-17 19:02:01,435 INFO XLE price=58.54 rsi=67.2 signal=FLAT action=flat
 2026-12-17 19:02:02,667 INFO STATUS market=open equity=$11049.82 cash=$11049.82 dailyPL=0.00% positions=[] pending=0 trades=138
+2026-12-17 19:32:01,672 INFO GLD price=339.41 rsi=65.8 signal=FLAT action=flat
+2026-12-17 19:32:01,673 INFO SPY price=715.98 rsi=72.6 signal=FLAT action=flat
+2026-12-17 19:32:01,674 INFO UCO price=47.33 rsi=73.6 signal=FLAT action=flat
+2026-12-17 19:32:01,675 INFO UNG price=10.21 rsi=28.9 signal=FLAT action=flat
+2026-12-17 19:32:01,676 INFO USO price=136.30 rsi=73.9 signal=FLAT action=flat
+2026-12-17 19:32:01,677 INFO XLE price=58.62 rsi=68.3 signal=FLAT action=flat
+2026-12-17 19:32:03,162 INFO STATUS market=open equity=$11049.82 cash=$11049.82 dailyPL=0.00% positions=[] pending=0 trades=138
